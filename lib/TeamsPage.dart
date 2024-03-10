@@ -22,7 +22,7 @@ class _TeamsPageState extends State<TeamsPage> {
     setState(() {
       if(value.isNotEmpty){
         teamSearch =teams.where((element) =>
-            element.strTeam.toLowerCase().contains(value.toLowerCase())).toList();
+            element['strTeam'].toLowerCase().contains(value.toLowerCase())).toList();
       }else{
         teamSearch = teams;
       }
